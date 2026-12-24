@@ -12,6 +12,14 @@
 
 Use the same installer for **Free** and **Full** on your platform.
 
+## 📚 User Guides
+
+Download the official 32-page PDF guide in your language.
+
+**[🇬🇧 English](https://github.com/armantamara79/ArmanDrop-Releases/releases/download/v2.0.0/ArmanDrop-2.0.0-Guide-EN.pdf)**　·　**[🇷🇺 Русский](https://github.com/armantamara79/ArmanDrop-Releases/releases/download/v2.0.0/ArmanDrop-2.0.0-Guide-RU.pdf)**　·　**[🇦🇲 Հայերեն](https://github.com/armantamara79/ArmanDrop-Releases/releases/download/v2.0.0/ArmanDrop-2.0.0-Guide-HY.pdf)**
+
+> The core features of ArmanDrop are the same on Windows and macOS. The screenshots and installation instructions in these guides are based on the Windows version.
+
 ## Why choose ArmanDrop?
 
 - **Keep your phone number private.** Give a client or friend your 16-digit ArmanDrop ID. No SMS verification is required.
