@@ -16,7 +16,7 @@ Use the same installer for **Free** and **Full** on your platform.
 
 Download the official 32-page PDF guide in your language.
 
-**[🇬🇧 English](https://github.com/armantamara79/ArmanDrop-Releases/releases/download/v2.0.0/ArmanDrop-2.0.0-Guide-EN.pdf)**　·　**[🇷🇺 Русский](https://github.com/armantamara79/ArmanDrop-Releases/releases/download/v2.0.0/ArmanDrop-2.0.0-Guide-RU.pdf)**　·　**[🇦🇲 Հայերեն](https://github.com/armantamara79/ArmanDrop-Releases/releases/download/v2.0.0/ArmanDrop-2.0.0-Guide-HY.pdf)**
+**[<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png?v8" width="20" height="20" align="absmiddle" alt="🇬🇧"> English](https://github.com/armantamara79/ArmanDrop-Releases/releases/download/v2.0.0/ArmanDrop-2.0.0-Guide-EN.pdf)**　·　**[<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" align="absmiddle" alt="🇷🇺"> Русский](https://github.com/armantamara79/ArmanDrop-Releases/releases/download/v2.0.0/ArmanDrop-2.0.0-Guide-RU.pdf)**　·　**[<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1e6-1f1f2.png?v8" width="20" height="20" align="absmiddle" alt="🇦🇲"> Հայերեն](https://github.com/armantamara79/ArmanDrop-Releases/releases/download/v2.0.0/ArmanDrop-2.0.0-Guide-HY.pdf)**
 
 > The core features of ArmanDrop are the same on Windows and macOS. The screenshots and installation instructions in these guides are based on the Windows version.
 
